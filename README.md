@@ -1,22 +1,18 @@
 ## Hi! I'm Ryan
 
-I am a Computer Scientist and Mathematician with a wide range of technical
-interests. In my free time, I enjoy working on mathematical, statistical,
-and programming projects as personal hobbies.
+I am a Computer Scientist and Mathematician with a wide range of technical interests. In my free time, I enjoy working
+on mathematical, statistical, and programming projects as personal hobbies.
 
-Currently, I work as a Lead Quantitative Analyst (Vice President) at Wells
-Fargo, where I focus on researching, developing, and monitoring risk models
-across a broad range of asset classes.
+Currently, I work as a Lead Quantitative Analyst (Vice President) in CIB Counterparty Credit Risk Analytics at Wells
+Fargo, where I focus on researching, developing, and monitoring risk models across a broad range of asset classes.
 
-Feel free to reach out via email with any questions, comments, or ideas. I aim
-to respond reasonably quickly!
+Feel free to reach out via email with any questions, comments, or ideas. I aim to respond reasonably quickly!
 
 https://ryanagibson.com
 
 ### Some Projects
 
-A list of many of my personal projects is available at
-[Projects](https://ryanagibson.com/projects/).
+A list of many of my personal projects is available at [Projects](https://ryanagibson.com/projects/).
 
 I have also linked some GitHub projects in the images below!
 
